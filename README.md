@@ -88,14 +88,14 @@ Jika Anda perlu melatih ulang model atau menggunakan dataset baru, Anda dapat me
 
 ## Struktur File
 .
-├── stream-ice-ice.py       # File utama aplikasi Streamlit
-├── ambil data latih.py     # Skrip untuk ekstraksi fitur & training model
-├── dataset.csv             # Dataset fitur yang telah diekstrak
-├── requirements.txt        # Daftar library dependencies
-├── ice-ice_model.sav       # File model KNN tersimpan
-├── scaler.sav              # File scaler tersimpan
-├── image-dataset/          # Folder penyimpanan gambar upload
-└── result-Classification/  # Folder penyimpanan hasil Excel
+- stream-ice-ice.py       # File utama aplikasi Streamlit
+- ambil data latih.py     # Skrip untuk ekstraksi fitur & training model
+- dataset.csv             # Dataset fitur yang telah diekstrak
+- requirements.txt        # Daftar library dependencies
+- ice-ice_model.sav       # File model KNN tersimpan
+- scaler.sav              # File scaler tersimpan
+- image-dataset/          # Folder penyimpanan gambar upload
+- result-Classification/  # Folder penyimpanan hasil Excel
 
 ---
 *Dibuat untuk keperluan klasifikasi penyakit Ice-Ice pada rumput laut menggunakan Machine Learning.*
